@@ -4,6 +4,8 @@ A read-only [Model Context Protocol](https://modelcontextprotocol.io) (MCP) serv
 
 > **Status: beta.** Ported from code that runs in production, and tested here against mocked responses. Not yet verified against a live account from this repository. Please open an issue if something does not match the vendor's API.
 
+**Guide:** [NZ market rent data in Claude](https://sentrysolutions.ai/claude-connectors/nz-market-rent) on the Sentry AI site, with set-up steps, example questions and limits.
+
 ## What you can ask
 
 - "What is the market rent for a three-bedroom house in Titirangi South?"
