@@ -1,0 +1,66 @@
+{
+  "name": "nz-market-rent-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NZ Market Rent MCP server: New Zealand tenancy bond rent statistics from MBIE for Claude and other MCP clients",
+  "license": "MIT",
+  "author": "Sentry AI Solutions Limited (https://sentrysolutions.ai)",
+  "homepage": "https://github.com/sentry-ai/nz-market-rent-mcp-server#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sentry-ai/nz-market-rent-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sentry-ai/nz-market-rent-mcp-server/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "nz-market-rent-mcp-server": "./dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "claude",
+    "mbie",
+    "market-rent",
+    "rent",
+    "tenancy",
+    "tenancy-bond",
+    "tenancy-services",
+    "property-management",
+    "new-zealand",
+    "nz"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "start": "node dist/bin.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}
