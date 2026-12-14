@@ -1,5 +1,7 @@
 # NZ Market Rent MCP server: connect Claude to MBIE tenancy bond rent data
 
+[![sentry-ai/nz-market-rent-mcp-server MCP server](https://glama.ai/mcp/servers/sentry-ai/nz-market-rent-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sentry-ai/nz-market-rent-mcp-server)
+
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server that lets Claude, or any other MCP client, look up New Zealand market rents from the Market Rent API published by MBIE Tenancy Services. It is for property managers, landlords, tenants and analysts who want the weekly median, lower and upper quartile and mean rent from lodged bonds, by suburb, district or region, dwelling type and number of bedrooms. It runs on your own machine with your own MBIE subscription key.
 
 > **Status: beta.** Ported from code that runs in production, and tested here against mocked responses. Not yet verified against a live account from this repository. Please open an issue if something does not match the vendor's API.
@@ -135,6 +137,10 @@ npm run build
 ```
 
 Tests run against mocked HTTP: no test calls MBIE.
+
+## Try it on Glama
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/sentry-ai/nz-market-rent-mcp-server), where you can browse its tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
 
 ## Other connectors from Sentry AI
 
